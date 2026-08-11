@@ -1,0 +1,17 @@
+header{
+    background-color: brown;
+    color: chartreuse;
+    text-align: center;
+    margin: 0 auto;
+    max-width: 500px;
+}
+
+main{
+    background-color: burlywood;
+    color:black;
+}
+
+footer{
+    background-color: aqua;
+    color: brown;
+}
